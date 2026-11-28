@@ -1225,6 +1225,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.ytn.co.kr/_ln/0115_201608071400105726',
     videoUrl: 'https://www.youtube.com/watch?v=tQwOe-9qqbs',
   },
+  {
+    id: 'cc-busan-mo-younggwang',
+    caseNo: '2003 · 부산 해운대',
+    title: '모영광 군 실종 사건',
+    occurredDate: '2003-10-10',
+    region: '부산광역시 해운대구',
+    status: 'unsolved',
+    summary:
+      '2003년 10월 부산 해운대구 장산 성불사로 어린이집 소풍을 간 만 2세 남아가 일행과 떨어진 사이 자취를 감췄다. 22년 넘게 수색과 제보가 이어졌지만 아이의 행방은 밝혀지지 않았다.',
+    details:
+      '2003년 10월 10일 부산 해운대구 장산 성불사로 소풍을 간 어린이집 원생 모영광 군(당시 만 2세)이 일행이 다시 모이는 과정에서 사라진 것이 확인됐다. 어린이집에 다닌 지 닷새째 되는 날이었다. 보조교사를 따라 화장실 쪽으로 이동했을 가능성이 제기됐지만 이는 추정일 뿐이었고, 경찰이 관련자를 여러 차례 조사했지만 뚜렷한 혐의점을 찾지 못했다. 대대적인 수색에도 영광 군을 봤다는 확실한 목격자나 이동 흔적은 나오지 않았다. 어머니는 지금도 제보를 확인하며 아들을 찾고 있고, 영광 군이 살아 있다면 2026년 현재 20대 중반이 됐을 것으로 추정된다.',
+    tags: ['어린이', '실종', '미해결'],
+    sourceUrl: 'https://www.wikitree.co.kr/articles/1139705',
+    videoUrl: 'https://www.youtube.com/watch?v=GOXMaENJOLc',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
