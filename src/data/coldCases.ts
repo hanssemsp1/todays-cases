@@ -1240,6 +1240,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.wikitree.co.kr/articles/1139705',
     videoUrl: 'https://www.youtube.com/watch?v=GOXMaENJOLc',
   },
+  {
+    id: 'cc-seoul-gayang-station-kim-ga-eul',
+    caseNo: '2022 · 서울 강서',
+    title: '가양역 실종 사건',
+    occurredDate: '2022-06-27',
+    region: '서울특별시 강서구(가양역 인근)',
+    status: 'unsolved',
+    summary:
+      '2022년 6월 서울 지하철 9호선 가양역 인근에서 20대 직장인 김가을 씨가 실종됐다. 버스 블랙박스에 가양대교 남단에 홀로 서 있는 마지막 모습이 담겼지만, 그 뒤 행방은 지금까지 확인되지 않고 있다.',
+    details:
+      '2022년 6월 27일 밤, 서울 강서구 가양역 인근에 살던 20대 직장인 김가을 씨가 자신의 거주지 인근에서 자취를 감췄다. 김씨는 실종 당일 밤 11시 1분쯤 119에 신고 전화를 걸었던 것으로 확인됐지만, 이후 연락이 끊겼다. 버스 블랙박스 영상에는 김씨로 추정되는 인물이 가양대교 남단에 홀로 서 있는 모습이 마지막으로 담겼다. 경찰은 대규모 수색을 벌이고 주변을 정밀 조사했지만 김씨의 행적이나 소재를 확인하지 못했다. 공교롭게도 비슷한 시기 같은 지역에서 또 다른 실종이 이어졌는데, 20대 남성 1명은 실종 한 달여 뒤 인천 강화도 갯벌에서 신체 일부만 발견돼 정확한 사망 원인조차 밝혀지지 않았다. 경찰은 여전히 김씨의 행방을 쫓고 있다.',
+    tags: ['실종', '서울', '가양역', '미해결'],
+    sourceUrl: 'https://www.youtube.com/watch?v=YBpLNC4YyQI',
+    videoUrl: 'https://www.youtube.com/watch?v=YBpLNC4YyQI',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
