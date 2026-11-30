@@ -1255,6 +1255,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.youtube.com/watch?v=YBpLNC4YyQI',
     videoUrl: 'https://www.youtube.com/watch?v=YBpLNC4YyQI',
   },
+  {
+    id: 'cc-gimhae-noodle-shop-owner-missing',
+    caseNo: '2009 · 경남 김해',
+    title: '김해 국숫집 사장 실종 사건',
+    occurredDate: '2009-05-01',
+    region: '경상남도 김해시',
+    status: 'unsolved',
+    summary:
+      '국숫집을 운영하던 김춘자 씨가 2009년 5월 가게 문을 닫고 자신의 차를 몰고 나간 뒤 자취를 감췄다. CCTV에는 몇 시간 뒤 다른 사람이 그녀의 차를 몰고 돌아오는 모습이 찍혔지만, 지금까지 행방은 밝혀지지 않았다.',
+    details:
+      '2009년 5월 경남 김해에서 국숫집을 운영하던 김춘자 씨가 영업을 마친 뒤 자신의 차량을 몰고 가게를 나섰다. 그 뒤로 김씨와의 연락은 완전히 끊겼다. 그런데 새벽 1시 40분쯍 그녀의 차량이 가게 인근 CCTV에 다시 포착됐는데, 운전석에는 김씨가 아닌 다른 사람이 타고 있었다. 경찰은 영상에 찍힌 인물을 특정해 조사했지만 결정적인 증거를 확보하지 못해 그를 처벌하지 못했다. 가족과 지인들의 통화 내역, 주변인 진술 등을 토대로 수사가 이어졌지만 김씨가 어디로 갔는지, 생사 여부조차 지금까지 확인되지 않고 있다.',
+    tags: ['실종', '경남', '김해', '미해결'],
+    sourceUrl: 'https://www.youtube.com/watch?v=IppFIPb51Ao',
+    videoUrl: 'https://www.youtube.com/watch?v=IppFIPb51Ao',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
