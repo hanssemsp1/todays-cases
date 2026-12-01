@@ -1270,6 +1270,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.youtube.com/watch?v=IppFIPb51Ao',
     videoUrl: 'https://www.youtube.com/watch?v=IppFIPb51Ao',
   },
+  {
+    id: 'cc-cheonan-highschool-girl-missing',
+    caseNo: '2004 · 충남 천안',
+    title: '천안 여고생 박수진 양 실종 사건',
+    occurredDate: '2004-10-09',
+    region: '충청남도 천안시 동남구 성황동',
+    status: 'unsolved',
+    summary:
+      '2004년 10월 토요일 오후, 천안의 한 고등학교를 나선 뒤 16살 박수진 양이 자취를 감췄다. 다음 날 유흥가 골목에서 책가방과 교복, 신발 등 소지품만 발견됐고, 20년이 넘도록 생사조차 확인되지 않고 있다.',
+    details:
+      '2004년 10월 9일 토요일, 충남 천안시 동남구 성황동의 한 고등학교에 다니던 1학년 박수진 양이 오전 수업만 있던 하교길에 자취를 감췄다. 학교 앞 버스 정류장 주변에서 서성이는 모습을 봤다는 목격담이 나왔고, 그날 밤에는 천안 버스터미널 근처에서 봤다는 진술도 경찰에 접수됐다. 다음 날인 10일 저녁, 천안 성정동의 한 유흥가 골목에서 박양의 책가방과 교복, 안경, 휴대전화, 구두 등 소지품이 한꺼번에 발견됐다. 경찰은 처음에는 단순 가출로 보고 수사했지만 가족들은 가출 가능성을 강하게 부인했고, 이후 경찰은 수사 방향을 납치 사건으로 바꿔 공개수사에 나섰다. 제보가 100여 건 접수됐지만 모두 사건과 무관한 것으로 확인됐고, 2004년 11월에는 공개수사 프로그램에도 소개됐지만 끝내 단서를 찾지 못했다. 20년이 넘도록 박양의 생사조차 확인되지 않은 채 사건은 미제로 남아 있다.',
+    tags: ['실종', '충남', '천안', '여고생', '미해결'],
+    sourceUrl: 'https://www.youtube.com/watch?v=SGNAE8DCJrg',
+    videoUrl: 'https://www.youtube.com/watch?v=SGNAE8DCJrg',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
