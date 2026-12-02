@@ -1285,6 +1285,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.youtube.com/watch?v=SGNAE8DCJrg',
     videoUrl: 'https://www.youtube.com/watch?v=SGNAE8DCJrg',
   },
+  {
+    id: 'cc-pyeongildo-island-murder',
+    caseNo: '2016 · 전남 완도',
+    title: '평일도 살인사건',
+    occurredDate: '2016-05-16',
+    region: '전남 완도군 평일도',
+    status: 'unsolved',
+    summary:
+      '전남 완도 앞의 작은 섬 평일도에서 홀로 지내던 주민이 자택에서 둔기에 맞아 숨진 채 발견됐다. 배를 타야만 드나들 수 있는 섬의 특성상 범인이 여전히 주민들 사이에 있을 수 있다는 의혹이 제기됐지만, 10년 가까이 범인을 찾지 못하고 있다.',
+    details:
+      '2016년 5월 전남 완도 인근의 작은 섬 평일도에서 홀로 지내던 주민 김씨(가명)가 자택 안방에서 머리를 둔기로 수차례 맞아 숨진 채 발견됐다. 과학수사팀은 현장에서 240여 점에 이르는 샘플을 채취했지만 결정적인 증거를 확보하지 못했다. 평일도는 배를 타지 않으면 드나들기 어려운 작은 섬이라는 특성 때문에, 범행 이후에도 범인이 여전히 섬 주민들 사이에 있을 수 있다는 의혹이 제기됐다. 프로파일러들은 외부인의 범행으로 보기는 어렵다는 의견을 냈고, SBS "그것이 알고싶다"는 2017년 4월 이 사건을 "범인은 섬 안에 있다?"라는 제목으로 다루며 주민들의 반응과 수사 과정의 의문점을 조명했다. 평소 이웃들에게 "법 없이도 살 사람"이라는 평을 들었던 피해자의 죽음은 여전히 미제로 남아 있다.',
+    tags: ['섬마을', '둔기살해', '미제사건'],
+    sourceUrl: 'https://www.topstarnews.net/news/articleView.html?idxno=413929',
+    videoUrl: 'https://www.youtube.com/watch?v=Y7r1midvVyE',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
