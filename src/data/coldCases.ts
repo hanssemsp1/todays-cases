@@ -1300,6 +1300,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.topstarnews.net/news/articleView.html?idxno=413929',
     videoUrl: 'https://www.youtube.com/watch?v=Y7r1midvVyE',
   },
+  {
+    id: 'cc-busan-smb-couple-disappearance',
+    caseNo: '2007 · 부산',
+    title: '부산 중소기업 사장 부부 실종 사건',
+    occurredDate: '2007-04-19',
+    region: '부산광역시',
+    status: 'cold',
+    summary:
+      '2007년 4월 부산에서 중소기업을 운영하던 최씨 부부가 하루 사이 잇따라 사라졌다. 유력 용의자로 지목된 동업자가 2012년 숨진 채 발견되면서 사건은 진실을 밝히지 못한 채 미제로 남았다.',
+    details:
+      '2007년 4월 19일 부산에서 중소기업을 운영하던 50대 남성 최씨가 낮에 외출한 뒤 연락이 끊겼다. 같은 날 저녁에는 아내 조씨마저 남편의 동업자로부터 걸려온 전화를 받고 집을 나선 뒤 자취를 감췄다. 경찰은 남편과 마지막으로 만난 동업자를 유력 용의자로 지목했고, 수사 과정에서 그가 최씨의 휴대전화를 이용해 자신의 알리바이를 조작한 사실을 확인했다. 그러나 결정적인 증거를 끝내 확보하지 못한 채 수사가 길어졌고, 2012년 해당 동업자가 경남 거제시에서 주식 관련 내용이 담긴 유서를 남기고 숨진 채 발견되면서 진실을 밝힐 핵심 단서마저 사라졌다. 부산경찰청 미제사건전담팀이 이후 사건을 재수사했지만 부부의 행방은 지금까지도 확인되지 않고 있다.',
+    tags: ['부부실종', '미제사건', '중소기업'],
+    sourceUrl: 'https://www.youtube.com/watch?v=GDBGDUpUV_c',
+    videoUrl: 'https://www.youtube.com/watch?v=GDBGDUpUV_c',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
