@@ -1315,6 +1315,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.youtube.com/watch?v=GDBGDUpUV_c',
     videoUrl: 'https://www.youtube.com/watch?v=GDBGDUpUV_c',
   },
+  {
+    id: 'cc-nodeulgil-murder',
+    caseNo: '2006 · 서울 영등포구',
+    title: '노들길 살인사건',
+    occurredDate: '2006-07-02',
+    region: '서울 영등포구',
+    status: 'unsolved',
+    summary:
+      '서울 당산역 부근에서 친구와 술을 마신 뒤 실종된 20대 여성이 약 24시간 만에 한강변 노들길에서 숨진 채 발견됐다. 목 졸림에 의한 질식사로 추정되지만 범인은 20년 가까이 밝혀지지 않고 있다.',
+    details:
+      '2006년 7월 2일 20대 여성이 친구와 술을 마신 뒤 서울 당산역 부근에서 실종됐다. 약 24시간 뒤 피해자는 성산대교 인근 한강변 노들길에서 숨진 채 발견됐다. 부검 결과 사인은 목 졸림에 의한 질식사였고, 팔에는 테이프로 묶였던 흔적이 있었으며 시신은 범행 후 씻겨진 것으로 추정됐다. 경찰은 주변 인물 1천여 명을 조사하고 CCTV를 확인했지만 결정적인 단서를 찾지 못했다. SBS "그것이 알고싶다"는 2007년 1월 이 사건을 다뤘으나, 범인은 지금까지도 밝혀지지 않았다.',
+    tags: ['여성', '살인', '미제사건'],
+    sourceUrl: 'https://www.youtube.com/watch?v=vqTIoutRVEI',
+    videoUrl: 'https://www.youtube.com/watch?v=vqTIoutRVEI',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
