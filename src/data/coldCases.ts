@@ -1330,6 +1330,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.youtube.com/watch?v=vqTIoutRVEI',
     videoUrl: 'https://www.youtube.com/watch?v=vqTIoutRVEI',
   },
+  {
+    id: 'cc-mungyeong-cross-death',
+    caseNo: '2011 · 경북 문경',
+    title: '문경 십자가 변사 사건',
+    occurredDate: '2011-05-01',
+    region: '경북 문경시',
+    status: 'cold',
+    summary:
+      '경북 문경의 한 폐채석장에서 택시기사로 일하던 50대 남성이 나무 십자가에 못 박힌 채 숨진 상태로 발견됐다. 경찰은 외부의 도움 없는 자살로 결론 내리고 사건을 종결했지만, 혼자 힘으로 가능한 일이었는지를 둘러싼 의문은 지금도 풀리지 않고 있다.',
+    details:
+      '2011년 5월 1일 오후, 경북 문경시 둔덕산의 한 폐채석장에서 경남 창원에 살던 50대 남성 택시기사 김씨가 손과 발이 나무 십자가에 못으로 박힌 채 숨진 상태로 주민에게 발견돼 경찰에 신고됐다. 현장에 설치된 텐트 안에서는 십자가 제작 방법 등이 적힌 메모가 나왔고, 이는 이른바 "십자가 사건 실행계획서"로 불렸다. 경찰은 같은 달 17일 외부인의 조력 없이 홀로 벌인 자살로 판단하고 사건을 종결했다. 그러나 혼자서 자신의 손발을 십자가에 못 박고 몸을 세우는 일이 물리적으로 가능한지에 대한 의문이 끊이지 않았고, 타살이나 제3자의 조력 가능성을 둘러싼 논란이 방송과 언론을 통해 지금까지도 이어지고 있다.',
+    tags: ['변사', '자살·타살 논란', '미스터리'],
+    sourceUrl: 'https://weekly.khan.co.kr/article/201105181611591',
+    videoUrl: 'https://www.youtube.com/watch?v=ODENzEBceHI',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
