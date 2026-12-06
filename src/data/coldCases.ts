@@ -1345,6 +1345,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://weekly.khan.co.kr/article/201105181611591',
     videoUrl: 'https://www.youtube.com/watch?v=ODENzEBceHI',
   },
+  {
+    id: 'cc-choi-junwon-disappearance',
+    caseNo: '2000 · 서울 중랑구',
+    title: '최준원 양 실종 사건',
+    occurredDate: '2000-04-04',
+    region: '서울 중랑구',
+    status: 'unsolved',
+    summary:
+      '서울 중랑구 망우동 아파트 놀이터에서 놀던 4세 여아 최준원 양이 갑자기 사라졌다. 놀이터에서 아이를 지켜보던 낯선 중년 남성을 봤다는 목격담이 있었지만, 26년이 지난 지금까지도 아이의 행방은 밝혀지지 않았다.',
+    details:
+      '2000년 4월 4일 낮, 당시 4세였던 최준원 양은 유치원 수업을 마친 뒤 자신이 살던 서울 중랑구 망우동 염광아파트 단지 놀이터에서 친구들과 놀고 있었다. 오후 4시 반쯔음 아파트 경비원이 놀이터에서 준원 양을 목격한 것이 마지막으로 확인된 모습이었다. 이후 한 이웃 주민은 놀이터 옆 샛길에서 낯선 남성을 따라가는 아이를 봤다고 진술했고, 다른 목격자들은 놀이터 벤치에 앉아 있던 40대가량의 중년 남성이 준원 양을 지켜보고 있었다고 전했다. 경찰은 목격자 진술을 바탕으로 수사를 벌였지만 결정적인 단서를 찾지 못했다. 2020년에는 이 사건을 다룬 다큐멘터리 영화 "증발"이 공개됐고, 2023년에는 SBS "그것이 알고싶다"에서 준원 양의 현재 추정 모습을 토대로 다시 제보를 요청했지만, 사건은 여전히 미제로 남아 있다.',
+    tags: ['어린이', '실종', '미제사건'],
+    sourceUrl: 'https://www.wikitree.co.kr/articles/1140835',
+    videoUrl: 'https://www.youtube.com/watch?v=P2dEtrCc23U',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
