@@ -1360,6 +1360,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.wikitree.co.kr/articles/1140835',
     videoUrl: 'https://www.youtube.com/watch?v=P2dEtrCc23U',
   },
+  {
+    id: 'cc-tongyeong-rose-tunnel-killer',
+    caseNo: '2026 · 경남 통영',
+    title: '통영 60대 여성 살인사건',
+    occurredDate: '2026-06-10',
+    region: '경남 통영시',
+    status: 'unsolved',
+    summary:
+      '경남 통영의 한 시골 마을 전원주택에서 홀로 살던 60대 여성이 살해된 채 발견됐다. 범인은 모자와 복면으로 얼굴을 가린 채 범행해, 유일한 단서인 주택 외부 CCTV 영상에서도 신원을 알아볼 수 없었다.',
+    details:
+      '2026년 6월 10일 새벽 경남 통영시의 한 시골 마을에서 전원주택에 혼자 살던 60대 여성 서은주(가명) 씨가 살해된 채 발견됐다. 범인은 집 외부에 설치된 CCTV 1대에 모습이 포착됐지만 모자와 복면을 쓰고 있어 얼굴을 알아볼 수 없었고, 현장에서는 DNA나 지문 등 결정적 증거가 나오지 않았다. 경찰은 영상에 담긴 걸음걸이를 토대로 범인의 키를 175cm가량, 체격은 보통으로 추정하고 AI로 보정한 몽타주를 공개했지만 범행 동기와 신원은 밝혀지지 않았다. 신고 보상금이 최대 1억 원까지 걸렸지만 수사는 장기화되고 있다.',
+    tags: ['살인', 'CCTV', '미제사건'],
+    sourceUrl: 'https://www.wikitree.co.kr/articles/1146124',
+    videoUrl: 'https://www.youtube.com/watch?v=F5JRXNoTENk',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
