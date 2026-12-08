@@ -1375,6 +1375,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.wikitree.co.kr/articles/1146124',
     videoUrl: 'https://www.youtube.com/watch?v=F5JRXNoTENk',
   },
+  {
+    id: 'cc-jeju-lawyer-murder',
+    caseNo: '1999 · 제주',
+    title: '제주 변호사 피살사건',
+    occurredDate: '1999-11-05',
+    region: '제주특별자치도 제주시',
+    status: 'reopened',
+    summary:
+      '1999년 제주시내에 세워둔 승용차 안에서 검사 출신 변호사가 흉기에 찔려 숨진 채 발견됐다. 수사본부가 해체되며 미제로 남았던 사건은 2021년 한 제보로 재수사에 들어갔으나, 살인교사 혐의로 기소된 피고인이 끝내 무죄를 선고받아 진범은 밝혀지지 않았다.',
+    details:
+      '1999년 11월 5일 새벽 제주시 삼도2동에 세워진 승용차 안에서 검사 출신 이승용 변호사가 흉기에 찔려 숨진 채 발견됐다. 경찰은 수사본부를 꾸려 수사했지만 흉기와 범인을 특정하지 못한 채 1년 만에 수사본부를 해체했고, 사건은 장기 미제로 남았다. 2021년 SBS "그것이 알고싶다" 제작진에게 한 전직 조직폭력배가 자신이 조직 두목의 지시를 받아 지인에게 살해를 교사했다고 제보하면서, 사건은 22년 만에 다시 수사선상에 올랐다. 경찰은 그를 살인교사 혐의로 체포해 구속영장을 신청했지만, 재판에서는 증거 부족 등을 이유로 끝내 무죄가 확정됐다. 변호사가 왜, 누구의 손에 살해됐는지는 지금도 공식적으로 밝혀지지 않았다.',
+    tags: ['살인', '제보', '미제사건'],
+    sourceUrl: 'https://www.youtube.com/watch?v=g6VrjXmUzKM',
+    videoUrl: 'https://www.youtube.com/watch?v=g6VrjXmUzKM',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
