@@ -1390,6 +1390,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.youtube.com/watch?v=g6VrjXmUzKM',
     videoUrl: 'https://www.youtube.com/watch?v=g6VrjXmUzKM',
   },
+  {
+    id: 'cc-gwangju-tape-murder',
+    caseNo: '2004 · 광주',
+    title: '광주 테이프 살인사건',
+    occurredDate: '2004-09-14',
+    region: '광주광역시',
+    status: 'cold',
+    summary:
+      '2004년 광주의 한 아파트에서 22살 대학생이 얼굴에 박스테이프가 감기고 양손이 묶인 채 숨진 사건이다. 지문·족적·DNA 등 결정적 증거가 남지 않아 20년 넘게 미제로 남았지만, 최근 증거물 재감정으로 범인의 DNA에 대한 새로운 단서가 포착됐다.',
+    details:
+      '2004년 9월 14일 광주광역시의 한 아파트에서 22살 대학생 딸이 숨진 채 발견됐다. 얼굴은 노란색 박스테이프로 감겨 있었고 양손은 뒤로 묶여 있었다. 경찰은 아는 사이의 범인이 피해자가 혼자 있는 틈을 노렸을 것으로 추정했지만, 아파트에 CCTV가 설치돼 있지 않았고 목격자도 없었으며 현장에서 지문, 족적, DNA 등 결정적 증거가 나오지 않아 수사는 난항을 겪었다. 경찰은 원한관계와 단순 강도, 성도착증 환자 등을 상대로 광범위하게 수사했지만 용의자를 특정하지 못한 채 사건은 미제로 남았다. 증거물은 지금도 광주지방경찰청 증거보관실에 보관돼 있으며, 최근 재수사 과정에서 증거물 재감정을 통해 범인의 DNA에 대한 새로운 단서가 포착된 것으로 알려졌다.',
+    tags: ['살인', '미제사건', 'DNA', '청테이프'],
+    sourceUrl: 'https://www.youtube.com/watch?v=tzwa_jM8eRs',
+    videoUrl: 'https://www.youtube.com/watch?v=tzwa_jM8eRs',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
