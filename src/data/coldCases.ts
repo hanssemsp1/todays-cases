@@ -1420,6 +1420,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.heraldk.com/article/2026021421111921013',
     videoUrl: 'https://www.youtube.com/watch?v=-tlod-ntnh0',
   },
+  {
+    id: 'cc-sunchang-wristless-skeleton',
+    caseNo: '2010 · 전북 순창',
+    title: '순창 손목 없는 백골 시신 사건',
+    occurredDate: '2010-10-19',
+    region: '전북 순창군',
+    status: 'unsolved',
+    summary:
+      '2010년 10월 전북 순창의 야산에서 약초를 캐던 50대 남성이 동물 뼈 더미 속에 섞여 있던 사람의 유골을 발견했다. 발견된 시신은 양 손목 부분이 없는 상태였고, 신원과 범인 모두 15년 넘게 밝혀지지 않고 있다.',
+    details:
+      '2010년 10월 19일 전북 순창군의 한 야산에서 약초를 캐던 50대 남성이 동물 뼈 더미 속에서 사람의 유골을 발견해 경찰에 신고했다. 수습된 유골은 양 손목 부분이 없는 상태였는데, 수사기관은 범인이 신원 확인을 어렵게 하려고 손목을 따로 처리했을 가능성에 주목했다. 경찰은 유골의 상태와 발견 지점 등을 근거로 범행에 특정 기술이나 도구가 동원됐을 가능성을 염두에 두고 주변 인물을 조사했지만, 신원과 범인을 특정할 결정적 증거를 찾지 못했다. 사건은 현재까지 피해자의 신원조차 밝혀지지 않은 채 미제로 남아 있다.',
+    tags: ['백골', '토막시신', '미제', '전북'],
+    sourceUrl: 'https://www.youtube.com/watch?v=XP2SN0xmihA',
+    videoUrl: 'https://www.youtube.com/watch?v=XP2SN0xmihA',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
