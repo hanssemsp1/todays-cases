@@ -1435,6 +1435,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.youtube.com/watch?v=XP2SN0xmihA',
     videoUrl: 'https://www.youtube.com/watch?v=XP2SN0xmihA',
   },
+  {
+    id: 'cc-woojeongseon-missing',
+    caseNo: '2004 · 경기 광주',
+    title: '우정선 양 실종 사건',
+    occurredDate: '2004-09-19',
+    region: '경기도 광주시',
+    status: 'unsolved',
+    summary:
+      '2004년 9월 경기 광주의 아파트 인근에서 놀던 5세 우정선 양이 네발자전거와 함께 흔적도 없이 사라졌다. 2023년 인근에서 아동 백골 시신이 발견돼 다시 주목받았지만 우양이 아닌 것으로 확인됐고, 22년이 지난 지금까지 행방이 밝혀지지 않고 있다.',
+    details:
+      '2004년 9월 19일 낮 경기 광주시의 한 아파트 주차장 앞에서, 큰어머니 집 앞 공터에 놀러 나갔던 5세 우정선 양이 네발자전거를 탄 채 사라졌다. 어머니가 지인들과의 모임으로 잠시 집을 비운 사이 벌어진 일로, 목격자나 뚜렷한 흔적이 남지 않아 수사는 난항을 겪었다. 2023년 인근 남한산성 부근에서 아동 백골 시신이 발견돼 우양일 가능성이 제기됐지만, 치아 상태와 치과 치료 기록, DNA 검사 결과를 종합한 끝에 우양이 아닌 것으로 확인됐다. 우정선 양 실종 사건은 대한민국의 대표적인 장기 미해결 어린이 실종 사건 중 하나로 꼽히며, 가족은 해외 입양 가능성까지 염두에 두고 지금도 딸의 행방을 찾고 있다.',
+    tags: ['어린이', '실종', '장기미제'],
+    sourceUrl: 'https://www.wikitree.co.kr/articles/1143158',
+    videoUrl: 'https://www.youtube.com/watch?v=JVWCZREqEM4',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
