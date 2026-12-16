@@ -1495,6 +1495,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.mt.co.kr/article/2026090914513217363',
     videoUrl: 'https://www.youtube.com/watch?v=-agJzSXApXs',
   },
+  {
+    id: 'cc-geoje-rooftop-cement-burial',
+    caseNo: '2009 · 경남 거제',
+    title: '거제 옥탑방 시멘트 암매장 살인사건',
+    occurredDate: '2009-01-01',
+    region: '경남 거제시 고현동',
+    status: 'unsolved',
+    summary:
+      '경남 거제의 한 옥탑방에서 동거하던 30대 여성이 실종된 지 16년 만에, 방수 공사를 위해 시멘트 더미를 깨던 중 그 안에서 여성의 시신이 발견됐다. 함께 살던 남성은 자취를 감춘 뒤 16년째 행방이 묘연해 경찰과 방송이 제보를 호소하고 있다.',
+    details:
+      '경남 거제시 고현동의 한 옥탑방에 살던 30대 여성이 동거남과 함께 지내다 어느 날부터 연락이 끊겼지만, 당시에는 실종 사실이 제대로 알려지지 않은 채 묻혔다. 16년이 지난 뒤 해당 옥탑방에서 방수 공사가 진행되던 중 인부들이 시멘트 더미를 깨자 그 안에서 신원이 확인된 여성의 시신이 나왔다. 경찰 수사 결과 피해 여성과 동거하던 김모(58)씨가 유력한 용의자로 지목됐지만, 그는 이미 오래전 거처를 옮겨 종적을 감춘 상태였다. 경찰과 "그것이 알고 싶다" 제작진은 김씨의 인상착의와 신상을 공개하며 그를 목격했거나 아는 사람의 제보를 요청했지만, 방송 이후에도 그의 행방은 확인되지 않고 있다.',
+    tags: ['암매장', '실종', '동거', '장기도피', '그것이알고싶다'],
+    sourceUrl: 'https://www.youtube.com/watch?v=1gHensLCB4I',
+    videoUrl: 'https://www.youtube.com/watch?v=ODSKqo6wGb8',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
