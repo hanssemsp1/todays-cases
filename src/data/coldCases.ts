@@ -1510,6 +1510,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.youtube.com/watch?v=1gHensLCB4I',
     videoUrl: 'https://www.youtube.com/watch?v=ODSKqo6wGb8',
   },
+  {
+    id: 'cc-cheongwon-housewife-missing',
+    caseNo: '2005 · 충북 청원',
+    title: '청원군 주부 실종 사건',
+    occurredDate: '2005-02-18',
+    region: '충북 청주시(옛 청원군)',
+    status: 'unsolved',
+    summary:
+      '마을 부녀회장으로 평판이 좋았던 40대 주부가 버스를 기다리던 10여 분 사이에 흔적도 없이 사라졌다. 인출된 현금과 흐릿한 CCTV 영상 외에는 단서가 없어 20년 가까이 미제로 남아 있다.',
+    details:
+      '2005년 2월 충북 청원군(현 청주시) 강외면의 한 버스정류장에서 마을 부녀회장으로 평판이 좋았던 40대 주부 조모 씨가 자취를 감췄다. 타려던 버스를 놓쳐 다음 차를 기다리던 10여 분 사이에 벌어진 일로, 목격자가 전혀 없었다. 실종 당일 밤과 다음 날 아침 조씨 명의 카드로 인근 은행 두 곳에서 현금이 인출된 사실이 확인돼 수사의 중요한 단서가 됐지만, 은행 CCTV에 찍힌 인물은 복면을 쓰고 있어 신원을 특정하지 못했다. 경찰은 비슷한 시기 인근 지역에서 택시기사가 벌인 여성 대상 연쇄살인 사건의 범행 공백기와 이 실종 사건의 연관성을 의심했으나 끝내 입증하지 못했다. 20년 가까이 지난 지금까지도 조씨의 행방은 밝혀지지 않고 있다.',
+    tags: ['주부', '실종', '미제'],
+    sourceUrl: 'https://www.segye.com/newsView/20100331002269',
+    videoUrl: 'https://www.youtube.com/watch?v=Adtt27Y1dmg',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
