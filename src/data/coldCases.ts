@@ -1570,6 +1570,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.newspim.com/news/view/20150123000131',
     videoUrl: 'https://www.youtube.com/watch?v=TH21wQZHGJE',
   },
+  {
+    id: 'cc-daegu-dalseong-park-yogurt-poisoning',
+    caseNo: '2004 · 대구 중구',
+    title: '대구 달성공원·두류공원 요구르트 독극물 사건',
+    occurredDate: '2004-09-01',
+    region: '대구광역시 중구',
+    status: 'unsolved',
+    summary:
+      '2004년 8~9월 대구 달성공원과 두류공원 일대 벤치에 놓인 요구르트에서 농약 성분이 잇따라 검출돼 1명이 숨지고 12명이 다쳤다. 노숙인 등이 마신 요구르트에서 독극물이 검출됐지만 범인은 끝내 잡히지 않았다.',
+    details:
+      "2004년 8월부터 9월 사이 대구 중구 달성공원과 인근 두류공원 벤치 곳곳에 요구르트가 놓여 있었고, 이를 마신 사람들이 잇따라 이상 증세를 보이며 쓰러졌다. 9월에는 공원 벤치에 놓인 요구르트 세 병을 마신 노숙인 전모(당시 63세)씨가 의식을 잃고 병원으로 옮겨졌으나 끝내 숨졌다. 두 공원 일대에서 모두 7건의 유사한 사건이 확인됐고, 이로 인해 1명이 숨지고 12명이 다쳤다. 국립과학수사연구소 감정 결과 요구르트에서는 진딧물이나 담배나방 방제에 쓰이는 원예용 농약 '메소밀' 성분이 검출됐다. 경찰은 피해자들의 진술을 토대로 50대 남녀와 30대 남성 등을 유력 용의자로 지목해 수사했지만, 수사가 석 달 가까이 이어지도록 결정적 단서를 찾지 못했다. 초동 수사가 미흡했다는 지적도 나왔고, 사건은 범인을 특정하지 못한 채 장기 미제로 남아 있다.",
+    tags: ['독극물', '공원', '미제'],
+    sourceUrl: 'https://www.youtube.com/watch?v=NQMQd35BshE',
+    videoUrl: 'https://www.youtube.com/watch?v=NQMQd35BshE',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
