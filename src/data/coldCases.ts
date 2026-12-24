@@ -1615,6 +1615,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://news.sbs.co.kr/news/endPage.do?news_id=N1003550490',
     videoUrl: 'https://www.youtube.com/watch?v=NMtNhY3EPb0',
   },
+  {
+    id: 'cc-incheon-byeongbangdong-landlady',
+    caseNo: '2008 · 인천 계양구',
+    title: '인천 병방동 주부 살인사건',
+    occurredDate: '2008-08-19',
+    region: '인천 계양구 병방동',
+    status: 'cold',
+    summary:
+      '2008년 인천 계양구 병방동에서 다세대주택을 소유하며 세를 놓던 60대 여성이 아파트 옹벽 옆 주차된 차량 사이에서 숨진 채 발견됐다. 강도살인으로 추정되는 용의자가 뒤늦게 특정돼 수배됐지만 끝내 붙잡히지 않았다.',
+    details:
+      '2008년 8월 19일 오전 5시 50분쯤 인천 계양구 병방동의 한 아파트 옹벽 옆에 일렬로 주차된 차량 사이에서 다세대주택 집주인으로 세입자를 두고 살던 60대 여성 송모씨가 숨진 채 발견됐다. 인근 병방시장 상인들은 그를 오랫동안 정겨운 애칭으로 불러 왔을 만큼 동네에서 낯익은 인물이었다. 초기 수사에서는 뚜렷한 단서를 확보하지 못해 사건이 장기 미제로 남았다. 이후 인천지방경찰청 미제사건 전담팀이 사건을 재검토하며 40대 남성을 강도살인 용의자로 지목해 수배했다고 알려졌지만, 이후 검거로 이어졌는지는 추가로 확인되지 않고 있다. "김복준의 사건속으로"는 이 사건을 다루며 오랜 세월 풀리지 않은 수사 경과를 짚었다.',
+    tags: ['강도살인', '미제사건', '인천'],
+    sourceUrl: 'https://www.khan.co.kr/article/201605191018001',
+    videoUrl: 'https://www.youtube.com/watch?v=8qyBP26P60A',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
