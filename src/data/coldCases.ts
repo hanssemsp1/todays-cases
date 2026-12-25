@@ -1630,6 +1630,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.khan.co.kr/article/201605191018001',
     videoUrl: 'https://www.youtube.com/watch?v=8qyBP26P60A',
   },
+  {
+    id: 'cc-seoul-1752-kim-insook-disappearance',
+    caseNo: '2004 · 서울',
+    title: '서울 호텔 1752호 보험설계사 실종 사건',
+    occurredDate: '2004-05-07',
+    region: '서울',
+    status: 'cold',
+    summary:
+      '2004년 5월 서울의 한 호텔에 투숙했던 30대 보험설계사 김인숙 씨가 돌연 실종됐다. 유력 용의자가 한때 범행을 자백했으나 이후 진술을 번복했고, 시신도 끝내 발견되지 않아 사건은 미제로 남았다.',
+    details:
+      '2004년 5월 7일 임신 5개월이었던 보험설계사 김인숙 씨가 서울의 한 호텔 1752호에 투숙한 뒤 연락이 끊겼다. 김씨는 당시 연인 관계였던 남모씨와 함께 중국으로 떠날 계획이었던 것으로 알려졌다. 경찰은 실종 당시 김씨와 함께 있었던 남씨를 유력 용의자로 지목했고, 남씨는 실종 43일 만에 범행 일체를 자백했다. 하지만 이후 진술을 번복했고 시신이 끝내 발견되지 않으면서 살인 혐의를 입증하지 못한 채 풀려났다. 재판에서는 남씨에게 사기 혐의만 적용돼 비교적 가벼운 형이 확정됐다. SBS "그것이 알고싶다"는 "기묘한 실종, 기이한 죽음" 편에서 이 사건을 다루며 43일 만의 자백과 번복, 끝내 발견되지 않은 시신을 둘러싼 의문을 짚었다.',
+    tags: ['실종', '자백 번복', '미제'],
+    sourceUrl: 'https://www.busan.com/view/bstoday/view.php?code=20170701000033',
+    videoUrl: 'https://www.youtube.com/watch?v=dI9ajP7Kh7c',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
