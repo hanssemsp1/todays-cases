@@ -1660,6 +1660,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.youtube.com/watch?v=hWIpq7Grz8I',
     videoUrl: 'https://www.youtube.com/watch?v=hWIpq7Grz8I',
   },
+  {
+    id: 'cc-ulsan-okgyodong-danranjujeom-murder',
+    caseNo: '2001 · 울산',
+    title: '울산 옥교동 단란주점 여주인·종업원 피살 사건',
+    occurredDate: '2001-07-04',
+    region: '울산 · 중구',
+    status: 'unsolved',
+    summary:
+      '2001년 7월 울산 중구 옥교동의 한 지하 단란주점에서 여주인이 숨지고 아르바이트 여종업원이 크게 다친 채 발견됐다. 경찰이 1년 넘게 수사했지만 범인을 특정하지 못해 20년 넘게 미제로 남아 있다.',
+    details:
+      '2001년 7월 4일 새벽 2시가 넘은 시각, 울산 중구 옥교동의 한 지하 단란주점에 한 남성이 들어와 맥주를 주문한 뒤 여주인과 실랑이를 벌이다 급히 가게를 나갔다. 잠시 뒤 여주인이 숨진 채 발견됐고, 함께 있던 아르바이트 여종업원은 5~6m 떨어진 곳에서 피를 흘린 채 발견돼 병원으로 옮겨졌으나 숨졌다. 사건 현장을 처음 목격한 인근 중국집 주인은 단란주점 입구에서 남성 여러 명이 서성이는 것을 봤다고 진술했고, 수사기관은 범인이 종업원에게 성매매를 요구하다 여주인이 이를 막아서면서 범행이 벌어졌을 가능성에 무게를 뒀다. 울산경찰청은 옥교동파출소에 수사본부를 꾸려 1년 넘게 수사했지만 결정적 단서를 찾지 못했고, 이후로도 미제전담수사팀이 수차례 자료를 재검토해왔지만 범인은 특정되지 않았다. "디바제시카"는 이 사건을 다루며 현장에 남은 단서와 용의 가능성이 제기됐던 정황들을 짚었다.',
+    tags: ['단란주점', '여주인 피살', '미제살인', '울산'],
+    sourceUrl: 'https://www.youtube.com/watch?v=RJsCW0FFb5Q',
+    videoUrl: 'https://www.youtube.com/watch?v=RJsCW0FFb5Q',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
