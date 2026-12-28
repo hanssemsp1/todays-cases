@@ -1675,6 +1675,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.youtube.com/watch?v=RJsCW0FFb5Q',
     videoUrl: 'https://www.youtube.com/watch?v=RJsCW0FFb5Q',
   },
+  {
+    id: 'cc-namhae-expwy-munsan-ic-disappearance',
+    caseNo: '2013 · 경남',
+    title: '남해고속도로 문산IC 운전자 실종 사건',
+    occurredDate: '2013-05-27',
+    region: '경남 · 남해고속도로 문산IC 인근',
+    status: 'unsolved',
+    summary:
+      '2013년 5월 집중호우가 쏟아지던 밤, 남해고속도로 문산IC 부근에서 승용차가 중앙분리대를 들이받았다. 경찰이 현장에 도착했을 때 차 안에는 휴대전화와 지갑, 신발 등 소지품만 남아 있었고 운전자는 사라진 뒤였다.',
+    details:
+      '2013년 5월 27일 밤 8시쯤 집중호우가 내리던 남해고속도로 문산IC 부근에서 55세 강모 씨가 몰던 승용차가 중앙분리대를 들이받는 사고가 발생했다. 신고를 받고 출동한 경찰과 구급대가 현장에 도착했을 때 운전자는 보이지 않았고, 차 안에는 휴대전화와 지갑, 신발 등 소지품이 그대로 남아 있었다. 목격자 진술을 토대로 대대적인 수색이 이뤄졌지만 강씨의 행방은 끝내 확인되지 않았다. 조수석 쪽 깨진 유리에서 나온 머리카락은 국립과학수사연구원 분석 결과 강씨 딸의 DNA와 일치하지 않는 것으로 나타났다. 사고 현장 인근에는 가드레일을 들이받은 다른 차량과 견인차 기사들도 있어 경찰이 여러 경우의 수를 검토했지만 유력한 용의자는 특정하지 못했다. "그것이 알고싶다"는 이 사건을 여러 차례 재조명하며 당시 현장에 남은 단서들을 짚었다.',
+    tags: ['실종', '고속도로', '미제', '경남'],
+    sourceUrl: 'https://www.youtube.com/watch?v=eXqfUCEJv9o',
+    videoUrl: 'https://www.youtube.com/watch?v=eXqfUCEJv9o',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
