@@ -1690,6 +1690,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.youtube.com/watch?v=eXqfUCEJv9o',
     videoUrl: 'https://www.youtube.com/watch?v=eXqfUCEJv9o',
   },
+  {
+    id: 'cc-lee-jongwoon-lawyer-disappearance',
+    caseNo: '2004 · 서울',
+    title: '이종운 변호사 실종 사건',
+    occurredDate: '2004-07-29',
+    region: '서울특별시',
+    status: 'unsolved',
+    summary:
+      '결혼을 두 달 앞두고 있던 32세 변호사 이종운 씨가 2004년 7월 퇴근 후 갑자기 사라졌다. 경찰은 당초 단순 가출로 보고 내사를 종결했지만, 실종 직후 신용카드 사용 내역과 보험금 관련 정황이 뒤늦게 알려지며 의문이 커졌다.',
+    details:
+      '2004년 7월 29일 퇴근한 뒤 변호사 이종운 씨의 행방이 끊겼다. 당시 그는 결혼을 두 달 앞둔 예비 신랑이었다. 얼마 후 약혼녀에게 "다른 여자가 생겼다"며 헤어지자는 내용의 전화와 팩스가 왔고, 경찰은 이를 단순 가출로 보고 내사를 종결했다. 그러나 이 변호사의 가족이 수소문한 결과 실종 직후 이틀에 걸쳐 그의 신용카드가 사용된 사실과, 보험수익자를 변경하려던 시도가 있었던 정황이 뒤늦게 드러났다. 가족들은 그가 마지막으로 찍힌 것으로 보이는 남산1호터널 요금소 CCTV를 확보했지만, 화질 문제로 운전자가 누구인지는 특정하지 못했다. 공소시효 없는 실종 사건으로 남아 있으며, SBS "그것이 알고싶다"는 이 사건을 다루며 이 변호사와 마지막으로 함께 있었던 동행자를 찾는 제보를 요청했다.',
+    tags: ['변호사', '실종', '보험금 의혹'],
+    sourceUrl: 'https://www.dailian.co.kr/news/view/923094/',
+    videoUrl: 'https://www.youtube.com/watch?v=1Iwx-J1zYFg',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
