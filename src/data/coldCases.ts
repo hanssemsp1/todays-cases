@@ -1720,6 +1720,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.nocutnews.co.kr/news/4189150',
     videoUrl: 'https://www.youtube.com/watch?v=6jc2n_Kvze0',
   },
+  {
+    id: 'cc-ulsan-ulju-hut-murder',
+    caseNo: '2012 · 울산 울주',
+    title: '울주 움막 살인 사건',
+    occurredDate: '2012-06-19',
+    region: '울산 · 울주군 온양읍',
+    status: 'cold',
+    summary:
+      '2012년 6월 울산 울주군 온양읍의 외딴 움막에서 71세 김모 씨가 흉기에 찔려 숨진 채 발견됐다. 인적이 드문 곳이라 목격자도 CCTV도 없어 수사가 진전되지 못한 채 장기 미제로 남았다.',
+    details:
+      '2012년 6월 19일 오후 4시쯤 울산 울주군 온양읍의 한 움막에서 71세 김모 씨가 숨진 채 발견됐다. 경찰은 김씨가 흉기에 찔려 사망한 것으로 추정했지만, 현장이 인근 마을에서 1.5km가량 떨어진 외진 곳이어서 목격자가 나타나지 않았고 폐쇄회로(CC)TV도 설치돼 있지 않았다. 탐문 수사를 벌였지만 범인의 인상착의와 범행 동기, 심지어 범행에 쓰인 도구가 무엇인지조차 특정하지 못했다. 담당 경찰관은 김씨가 오랫동안 가족과 떨어져 혼자 지내왔고, 움막 안에서도 범인의 것으로 보이는 지문이 나오지 않았다고 밝혔다. SBS "꼬리에 꼬리를 무는 그날 이야기"는 이 사건을 다루며 당시 수사 기록과 남은 단서들을 재조명했다.',
+    tags: ['강력범죄', '미제', '울산'],
+    sourceUrl: 'https://www.seoul.co.kr/news/society/2012/12/22/20121222800102',
+    videoUrl: 'https://www.youtube.com/watch?v=VFfGoPMmIYQ',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
