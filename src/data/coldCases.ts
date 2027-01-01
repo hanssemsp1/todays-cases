@@ -1735,6 +1735,21 @@ export const COLD_CASES: ColdCaseItem[] = [
     sourceUrl: 'https://www.seoul.co.kr/news/society/2012/12/22/20121222800102',
     videoUrl: 'https://www.youtube.com/watch?v=VFfGoPMmIYQ',
   },
+  {
+    id: 'cc-incheon-byeongbang-housewife-murder',
+    caseNo: '2008 · 인천',
+    title: '인천 병방동 주부 살인사건',
+    occurredDate: '2008-08-19',
+    region: '인천광역시 계양구',
+    status: 'unsolved',
+    summary:
+      '2008년 8월 인천 계양구 병방동의 한 아파트 단지 옹벽 옆 주차 차량 사이에서 60대 여성이 얼굴 등을 심하게 맞은 채 숨진 상태로 발견됐다. 경찰은 40대 남성 용의자의 몽타주까지 공개했지만 끝내 검거하지 못했다.',
+    details:
+      '2008년 8월 19일 오전 5시 50분쯤 인천 계양구 병방동의 한 아파트 단지 옹벽 바로 옆, 일렬로 주차된 차량 사이에서 60대 여성 송모 씨가 숨진 채 발견됐다. 시신은 얼굴 등을 심하게 맞아 곳곳에 멍이 들어 있었다. 경찰은 강도살인 가능성을 염두에 두고 수사에 나서 40대로 추정되는 남성 용의자의 몽타주를 공개했지만 결정적인 단서를 확보하지 못했다. 사건은 인천지방경찰청 강력계 미제사건팀이 제보를 받으며 장기 미제로 남아 있다.',
+    tags: ['강력범죄', '미제', '인천'],
+    sourceUrl: 'https://www.youtube.com/watch?v=8qyBP26P60A',
+    videoUrl: 'https://www.youtube.com/watch?v=8qyBP26P60A',
+  },
 ]
 
 // ── "오늘의 미제사건" — 가장 최근에 올라온(배열의 마지막) 사건 ──────
